@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: recipe_lab
+    ports:
+      - "5434:5432"
+    volumes:
+      - recipe_lab_db:/var/lib/postgresql/data
+
+volumes:
+  recipe_lab_db:

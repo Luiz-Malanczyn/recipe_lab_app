@@ -1,0 +1,49 @@
+:root {
+  --bg: #fbf4ec;
+  --bg-card: #ffffff;
+  --ink: #2b201a;
+  --ink-muted: #7a685d;
+  --accent: #b5522a;
+  --accent-soft: #f3ddd0;
+  --border: #e6d9c9;
+  --danger: #a2322a;
+  --danger-soft: rgba(162, 50, 42, 0.1);
+  --warn: #a2682a;
+  --star: #d9a441;
+
+  font: 16px/1.5 -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  color-scheme: light dark;
+  color: var(--ink);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1a1512;
+    --bg-card: #241d18;
+    --ink: #f0e6db;
+    --ink-muted: #ab9a8c;
+    --accent: #e08053;
+    --accent-soft: rgba(224, 128, 83, 0.14);
+    --border: #3a2f27;
+    --danger: #e08a83;
+    --danger-soft: rgba(224, 138, 131, 0.14);
+    --warn: #e0a968;
+    --star: #e0bd6c;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1 {
+  font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+}
